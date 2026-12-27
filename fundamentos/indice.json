@@ -73,49 +73,49 @@
    "tamanho": 13283026
   },
   "dfp_cia_aberta_2022.zip": {
-   "lastModified": "Sun, 20 Dec 2026 10:37:00 GMT",
+   "lastModified": "Sun, 27 Dec 2026 10:35:47 GMT",
    "motivo": null,
    "status": "ok",
-   "tamanho": 13449822
+   "tamanho": 13449858
   },
   "dfp_cia_aberta_2023.zip": {
-   "lastModified": "Sun, 20 Dec 2026 10:31:46 GMT",
+   "lastModified": "Sun, 27 Dec 2026 10:30:34 GMT",
    "motivo": null,
    "status": "ok",
-   "tamanho": 13563411
+   "tamanho": 13564193
   },
   "dfp_cia_aberta_2024.zip": {
-   "lastModified": "Sun, 20 Dec 2026 10:26:05 GMT",
+   "lastModified": "Sun, 27 Dec 2026 10:25:26 GMT",
    "motivo": null,
    "status": "ok",
-   "tamanho": 13397577
+   "tamanho": 13397166
   },
   "dfp_cia_aberta_2025.zip": {
-   "lastModified": "Sun, 20 Dec 2026 10:20:38 GMT",
+   "lastModified": "Sun, 27 Dec 2026 10:20:33 GMT",
    "motivo": null,
    "status": "ok",
-   "tamanho": 12960668
+   "tamanho": 12978722
   },
   "dfp_cia_aberta_2026.zip": {
-   "lastModified": "Sun, 20 Dec 2026 10:15:22 GMT",
+   "lastModified": "Sun, 27 Dec 2026 10:15:01 GMT",
    "motivo": null,
    "status": "ok",
-   "tamanho": 243348
+   "tamanho": 265112
   },
   "itr_cia_aberta_2025.zip": {
-   "lastModified": "Sun, 20 Dec 2026 11:05:44 GMT",
+   "lastModified": "Sun, 27 Dec 2026 11:03:59 GMT",
    "motivo": null,
    "status": "ok",
-   "tamanho": 31744360
+   "tamanho": 31745791
   },
   "itr_cia_aberta_2026.zip": {
-   "lastModified": "Sun, 20 Dec 2026 10:50:46 GMT",
+   "lastModified": "Sun, 27 Dec 2026 10:49:16 GMT",
    "motivo": null,
    "status": "ok",
-   "tamanho": 29826520
+   "tamanho": 29915643
   }
  },
- "coletadoEm": "2026-12-20T17:26:52.500Z",
+ "coletadoEm": "2026-12-27T18:10:18.310Z",
  "companhias": {
   "002437": {
    "avisos": [],
